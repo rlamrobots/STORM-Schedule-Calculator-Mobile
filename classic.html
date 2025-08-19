@@ -1,10 +1,11 @@
 
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>STORM Schedule Calculator</title>
-    <style>
+<meta charset="utf-8"/>
+<title>STORM Schedule Calculator</title>
+<style>
         body {
             font-family: Arial, sans-serif;
             background-color: #f2f2f2;
@@ -49,16 +50,13 @@
     </style>
 </head>
 <body>
-<p><a href="index.html">Switch to Mobile Version</a></p>
-
-    <div class="card">
-        <h2>STORM Schedule Calculator</h2>
-        <label for="area">Working Area (m²):</label>
-        <input type="number" id="area" min="0" max="99999">
-
-        <label for="speed">Mowing Speed (m/s):</label>
-        <select id="speed">
-            <option value="">Select</option>
+<div class="card">
+<h2>STORM Schedule Calculator</h2>
+<label for="area">Working Area (m²):</label>
+<input id="area" max="99999" min="0" type="number"/>
+<label for="speed">Mowing Speed (m/s):</label>
+<select id="speed">
+<option value="">Select</option>
 <option value="0.20">0.20</option>
 <option value="0.25">0.25</option>
 <option value="0.30">0.30</option>
@@ -68,11 +66,10 @@
 <option value="0.50">0.50</option>
 <option value="0.55">0.55</option>
 <option value="0.60">0.60</option>
-        </select>
-
-        <label for="width">Mowing Width (cm):</label>
-        <select id="width">
-            <option value="">Select</option>
+</select>
+<label for="width">Mowing Width (cm):</label>
+<select id="width">
+<option value="">Select</option>
 <option value="14">14 cm</option>
 <option value="15">15 cm</option>
 <option value="16">16 cm</option>
@@ -88,26 +85,22 @@
 <option value="26">26 cm</option>
 <option value="27">27 cm</option>
 <option value="28">28 cm</option>
-        </select>
-
-        <label for="mode">Mowing Mode:</label>
-        <select id="mode">
-            <option value="single">Single Pass</option>
-            <option value="cross">Cross Mowing</option>
-        </select>
-
-        <label for="model">STORM Model:</label>
-        <select id="model">
-            <option value="2000">2000m²</option>
-            <option value="4000">4000m²</option>
-            <option value="6000">6000m²</option>
-        </select>
-
-        <button onclick="calculate()">Calculate</button>
-        <div class="result" id="result">Schedule Time Required: </div>
-    </div>
-
-    <script>
+</select>
+<label for="mode">Mowing Mode:</label>
+<select id="mode">
+<option value="single">Single Pass</option>
+<option value="cross">Cross Mowing</option>
+</select>
+<label for="model">STORM Model:</label>
+<select id="model">
+<option value="2000">2000m²</option>
+<option value="4000">4000m²</option>
+<option value="6000">6000m²</option>
+</select>
+<button onclick="calculate()">Calculate</button>
+<div class="result" id="result">Schedule Time Required: </div>
+</div>
+<script>
         const models = {
             "2000": { areaPerCharge: 450, chargeTime: 180 },
             "4000": { areaPerCharge: 600, chargeTime: 180 },
